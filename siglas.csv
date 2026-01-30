@@ -1,0 +1,237 @@
+sigla,significado
+A,Ampere
+A/C,Aircraft
+AC,Alternating Current
+ACK,Acknowledgement
+ACP,Audio Control Panel
+ADC,Air Data Computer
+ADF,Automatic Direction Finder
+AEO,All Engines Operative
+AFCS,Automatic Flight Control System
+AHD,Airbus Helicopters Deutschland
+AHRS,Attitude and Heading Reference System
+ALT.A,Altitude Acquire Mode
+AM,Amplitude Modulation
+AMM,Aircraft Maintenance Manual
+AP,Autopilot System
+APM,Autopilot Module
+APMS,Autopilot Mode Selector
+AR,Autorotation
+ARINC,Digital Bus (Aeronautical Radio Incorporated)
+ARIS,Anti Resonance Isolation System
+ASB,Alert Service Bulletin
+ATA,Air Transport Association
+ATC,Air Traffic Control
+A.TRIM,Autopilot Automatic Trim
+AVM,Avionic Manual
+BAT,Battery
+BAT MSTR,Battery Master
+BC,Back Course
+BIT,Built In Test
+BL,Buttock Line
+BMB,Battery Master Box
+BRT,Brightness Key
+BTC,Bus Tie Connector
+CAD,Caution and Advisory Display
+CBIT,Continuous Built In Test
+CCW,Counter Clock Wise
+CDS,Cockpit Display System
+CECG,Corrosion Erosion Control Guide
+CG,Center of Gravity
+CLP,Collective Lever Position
+CMA,Canadian Marconi NMS Equipment
+CMM,Components Maintenance Manual
+CMP,Continuous Maintenance Program
+COM,Communication System
+CONT,Control
+CPDS,Central Panel Display System
+CT,Continuity Test
+CT (Turbine),Compressor Turbine
+CW,Clock Wise
+DA,Decision Altitude
+DC,Direct Current
+DCPL,De-Couple
+DCU,Data Collection Unit
+DGPS,Differential Global Positioning System
+DH,Decision Height
+DISCH,Discharge
+DME,Distance Measuring Equipment
+DP,Dual Pilot
+DPIFR,Dual Pilot Instrument Flight Rules
+EASB,Emergency Alert Service Bulletin
+EC,Eurocopter
+EEC,Electronic Engine Control (PW)
+EECU,Electronic Control Unit (SHE)
+e.g.,For Example
+EGT,Exhaust Gas Temperature
+EHA,Electro-Hydraulic Actuator
+ELT,Emergency Locator Transmitter
+EMB,Electrical Master Box
+ENG,Engine
+EPC,Engine Power Check
+EPU,External Power Unit
+ESS,Essential
+ESS BUS,Essential Bus
+FADEC,Full Authority Digital Engine Control
+FCDM,Flight Control Display Module
+FCDS,Flight Control Display System
+fh,Flight Hours
+FLI,First Limit Indication
+FLIR,Forward Looking Infrared
+FLM,Flight Manual
+FMM,Fuel Management Module (PW)
+FMS,Flight Management System
+FMU,Fuel Metering Unit (SHE)
+FOG,Fibre Optic Gyros
+FS,Fuselage Station
+FWD,Forward
+g,Gram
+GA,Go Around
+GBS,Ground Base Software
+GCUB,Generator Control Unit Board
+GEN,Generator
+GFRP,Glass Fibre Reinforced Plastic
+GLC,Generator Line Contactor
+GNS,Garmin COM/NAV/GPS Equipment
+GPS,Global Positioning System
+GRP,Glassfiber Reinforced Plastic
+GS,Glide Slope
+GSM,Global System for Mobile Communication
+GTN,Garmin COM/NAV/GPS Equipment
+H/C,Helicopter
+HDG,Heading
+HIGE,Hover In Ground Effect
+HLC,High Load Contactor
+hPa,Hectopascal
+HPC,High Power Contactor
+HTG,Heating
+Hz,Hertz
+IAS,Indicated Air Speed
+IBF,Inlet Barrier Filter
+IBIT,Initialized Built In Test
+IC,Intercommunication
+ICP,Instrument Control Panel
+i.e.,That is
+IFR,Instrument Flight Rules
+IGN,Ignition
+IMA,Integrated Modular Avionics
+IN,Information Notice
+INSTR,Instrument
+INV,Inverter
+IPC,Illustrated Parts Catalog
+IPS,Inches per Second
+IS,International Standard
+kg,Kilogram
+KIAS,Knots Indicated Air Speed
+kts,Knots
+kW,Kilowatt
+LDG,Landing
+LED,Light Emitting Diode
+LH,Left Hand Side
+LOAP,List of Applicable Publications
+LOC,Localizer
+LRU,Line Replaceable Unit
+LVDT,Linear Variable Differential Transducer
+MAN,Manual Mode
+max,Maximum
+MCP,Maximum Continuous Power
+MCP (Panel),Multifunctional Control Panel
+MEL,Minimum Equipment List
+MGB,Main Gearbox
+MGT,Measured Gas Temperature
+MHA,Mechano-Hydraulic Actuator
+min,Minimum
+MISC,Miscellaneous
+MM,Mast Moment
+MM (Marker),Middle Marker
+mm,Millimeter
+MSM,Master Servicing Manual
+MSTR,Master
+MTC,Standard Practices Manual
+MTOM,Maximum Take-Off Mass
+N1,Compressor Rotor Speed
+N2,Power Turbine Speed
+NACA,National Advisory Committee for Aeronautics
+NAV,Navigation System
+ND,Navigation Display
+Nm,Newton meter
+NMS,Navigation Management System
+OAT,Outside Air Temperature
+OEI,One Engine Inoperative
+O.R.I.O.N.,Optimized Reader for Internet and Other Networks
+OVHT,Overheat
+OVSP,Overspeed
+PA,Pressure Altitude
+PA (Actuator),Parallel Actuator
+PBIT,Power Up Built In Test
+PELICAN,Packing Equipment Line for Integrated Concept of Avionique Nouvelle
+PFD,Primary Flight Display
+PIO,Pilot Induced Oscillation
+PLB,Protection and Logic Board
+PMA,Permanent Magnet Alternator
+P/N,Part Number
+psi,Pounds per square inch
+PW,Pratt & Whitney
+PWR,Power
+QTY,Quantity
+RA,Radar Altimeter
+RAIM,Receiver Autonomous Integrity Monitoring
+RCU,Reconfiguration Unit
+RCP,Remote Control Panel
+RD,Reference Datum
+rev,Revolution
+RH,Right Hand Side
+RPM,Revolutions Per Minute
+RVDT,Rotary Variable Differential Transducer
+SAS,Stability Augmentation System
+SAU,Sensor Amplifier Unit
+SB,Service Bulletin
+SBAS,Satellite Based Augmentation System
+SBC,Shedding Bus Connector
+SDS,System Description Section
+SEMA,Smart Electro-Mechanical Actuator
+SHE,Safran Helicopter Engines
+SIN,Safety Information Notice
+SMD,Smart Multifunction Display
+S/N,Serial Number
+SP,Single Pilot
+SPIFR,Single Pilot Instrument Flight Rules
+SPM,Standard Practices Manual
+SPU,Signal Processing Unit
+SRD,Status Revision Document
+SRM,Structural Repair Manual
+SW,Switch
+SW (Software),Software
+SYS,System
+T1,Engine Temperature at station 1
+TCAS,Traffic Collision Avoidance System
+TEMP,Temperature
+TOT,Turbine Outlet Temperature
+TQ,Torque
+TRQ,Torque
+TST,Test
+UL,Upper Limit
+USB,Universal Serial Bus
+V,Volt
+VAC,Voltage - Alternating Current
+VDC,Voltage - Direct Current
+VEH,Vehicle
+VEMD,Vehicle and Engine Monitoring Display
+VENT,Ventilation
+VFR,Visual Flight Rules
+VHF,Very High Frequency
+VLOC,VOR Localizer
+VNE,Never Exceed Speed
+VOR,Very High Frequency Omnidirectional Radio Ranging
+VS,Vertical Speed
+WAAS,Wide Area Augmentation System
+WDM,Wiring Diagram Manual
+WL,Waterline
+WXR,Weather Radar
+XMSN,Transmission
+M1, Motor 1
+M2, Motor 2
+M-1, Motor 1
+M-2, Motor 2
+Nr, velocidad del rotor principal (Main Rotor RPM)
+FML, Flight Manual Limitations (limitaciones del manual de vuelo)
